@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   outputFileTracingRoot: __dirname,
+  serverExternalPackages: ['pdf-parse', 'mammoth'],
+  turbopack: {},
   webpack: (config, { isServer }) => {
     // Exclude Node.js specific modules from client-side bundle
     if (!isServer) {
