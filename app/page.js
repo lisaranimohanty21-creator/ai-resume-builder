@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { 
-  FileText, Sparkles, Download, Zap, ArrowRight, CheckCircle, 
+  FileText, Sparkles, ArrowRight, CheckCircle,
   Star, TrendingUp, Shield, Layout, Wand2, Target, Users
 } from 'lucide-react';
 import ResumeRenderer from '@/components/ResumeRenderer';
@@ -338,7 +338,7 @@ export default function HomePage() {
                 <div className="flex gap-1 text-yellow-400 mb-6">
                   {[1, 2, 3, 4, 5].map(star => <Star key={star} className="w-5 h-5 fill-current" />)}
                 </div>
-                <p className="text-gray-700 text-lg mb-8 leading-relaxed">"{t.quote}"</p>
+                <p className="text-gray-700 text-lg mb-8 leading-relaxed">&ldquo;{t.quote}&rdquo;</p>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-blue-100 to-indigo-100 rounded-full flex items-center justify-center font-bold text-blue-700 shadow-inner">
                     {t.name[0]}

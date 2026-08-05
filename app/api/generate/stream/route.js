@@ -60,7 +60,7 @@ export async function POST(req) {
                     // Send the raw text to the client
                     controller.enqueue(new TextEncoder().encode(text));
                   }
-                } catch (e) {
+                } catch {
                   // Ignore JSON parse errors for incomplete chunks
                 }
               }

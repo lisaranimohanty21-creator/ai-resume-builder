@@ -3,7 +3,6 @@ import axios from 'axios';
 
 const GEMINI_API_KEY = process.env.GOOGLE_GEMINI_API_KEY || process.env.NEXT_PUBLIC_GEMINI_KEY;
 const DEFAULT_MODEL = process.env.GOOGLE_GEMINI_MODEL || process.env.GEMINI_MODEL || 'models/gemini-3.5-flash';
-const DEFAULT_MODEL_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent';
 
 function normalizeModelName(modelName) {
   let model = modelName || 'models/gemini-3.5-flash';

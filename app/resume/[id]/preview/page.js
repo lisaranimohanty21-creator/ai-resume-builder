@@ -1,6 +1,6 @@
 'use client';
 
-import { use, useEffect, useMemo, useState } from 'react';
+import { use, useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -13,9 +13,7 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Layout, Sparkles } from 'lucide-react';
 import { 
   createDefaultCustomization,
-  getTemplateDescription,
   getTemplateName,
-  listTemplateIds,
   DEFAULT_TEMPLATE_ID,
 } from '@/lib/templateConfig.js';
 
@@ -88,8 +86,6 @@ export default function PreviewPage({ params }) {
     saveResume();
     setIsTemplateModalOpen(false);
   };
-
-  const templateOptions = useMemo(() => listTemplateIds(), []);
 
   if (isLoading) {
     return (
